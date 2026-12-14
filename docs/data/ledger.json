@@ -1,32 +1,33 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T22:13:19.753590+00:00",
+  "updated_at": "2026-12-14T23:32:50.291917+00:00",
   "latest_run": {
-    "run_at": "2026-12-14T22:13:19.422868+00:00",
+    "run_at": "2026-12-14T23:32:49.871422+00:00",
     "status": "ok",
-    "ticker": "KXBTC15M-26DEC141715-15",
+    "ticker": "KXBTC15M-26DEC141845-45",
     "title": "BTC price up in next 15 mins?",
     "market_status": "active",
-    "open_time": "2026-12-14T22:00:00+00:00",
-    "close_time": "2026-12-14T22:15:00+00:00",
-    "window_label": "16:00 CST -> 16:15 CST",
-    "strike": 46331.3,
-    "spot": 46369.86,
-    "yes_bid_cents": 64,
-    "yes_ask_cents": 65,
-    "no_ask_cents": 36,
-    "p_up": 0.894217,
-    "p_down": 0.105783,
-    "yes_net_edge_cents": 10,
-    "no_net_edge_cents": -20,
-    "yes_reason": "clears conservative-v2 gate (net edge 10c >= 8c)",
-    "no_reason": "confidence 0.000 < 0.55",
-    "prediction": "UP",
-    "prediction_detail": "UP (buy Yes); conservative fair 79c ($0.79) vs market 65c ($0.65); net edge 10c",
-    "entry_cleared": true,
+    "open_time": "2026-12-14T23:30:00+00:00",
+    "close_time": "2026-12-14T23:45:00+00:00",
+    "window_label": "17:30 CST -> 17:45 CST",
+    "strike": 45621.5,
+    "spot": 45594.315,
+    "yes_bid_cents": 42,
+    "yes_ask_cents": 43,
+    "no_ask_cents": 58,
+    "p_up": 0.465493,
+    "p_down": 0.534507,
+    "yes_net_edge_cents": 0,
+    "no_net_edge_cents": -10,
+    "yes_reason": "confidence 0.000 < 0.55",
+    "no_reason": "confidence 0.069 < 0.55",
+    "prediction": "HOLD",
+    "prediction_detail": "HOLD  (model leans DOWN at 53.45%, but no side clears the 8c net-edge gate)",
+    "entry_cleared": false,
     "message": null
   },
-  "open_trades": [
+  "open_trades": [],
+  "settled_trades": [
     {
       "id": "KXBTC15M-26DEC141715-15:yes:2026-12-14T22:13:19.422868+00:00",
       "ticker": "KXBTC15M-26DEC141715-15",
@@ -41,8 +42,13 @@
       "strike": 46331.3,
       "spot_at_entry": 46369.86,
       "p_up_at_entry": 0.894217,
-      "net_edge_cents": 10
+      "net_edge_cents": 10,
+      "settled_at": "2026-12-14T22:15:05.707796Z",
+      "result": "no",
+      "won": false,
+      "pnl_dollars": -0.67,
+      "payout_dollars": 0.0,
+      "market_status": "finalized"
     }
-  ],
-  "settled_trades": []
+  ]
 }
