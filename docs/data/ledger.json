@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T16:57:18.271912+00:00",
+  "updated_at": "2026-12-19T17:18:08.856980+00:00",
   "latest_run": {
-    "run_at": "2026-12-19T16:57:17.970833+00:00",
+    "run_at": "2026-12-19T17:18:08.644372+00:00",
     "status": "error",
     "ticker": null,
     "title": null,
